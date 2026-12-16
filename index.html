@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#030b20">
+<title>Asraful Mobile Tools | Tools • Software • Support</title>
+<style>
+:root{--bg:#020817;--panel:#07152e;--panel2:#0b1e3e;--blue:#087bff;--cyan:#00d5ff;--text:#f4f8ff;--muted:#a9bad5;--line:#1455a3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 52% 30%,#06265b 0,#020817 48%,#010511 100%);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1250px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:#020817ed;border-bottom:1px solid #087bff;backdrop-filter:blur(12px)}
+.nav{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;line-height:.95;font-size:25px}.brandmark{width:52px;height:52px;border:3px solid var(--cyan);border-radius:16px;display:grid;place-items:center;color:var(--cyan);font-size:28px;box-shadow:0 0 20px #00bfff55}.brand span span{display:block;color:var(--cyan);font-size:23px}.links{display:flex;align-items:center;gap:24px;color:#e4efff;font-weight:700}.links a:hover{color:var(--cyan)}.navbtns{display:flex;gap:9px}.btn{border:1px solid var(--cyan);background:linear-gradient(120deg,#087bff,#0644d9);color:white;padding:12px 18px;border-radius:12px;font-weight:800;cursor:pointer;box-shadow:0 0 16px #007bff40}.btn.ghost{background:transparent}.btn:hover{filter:brightness(1.15);transform:translateY(-1px)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:58px 0 38px;min-height:560px}.eyebrow{display:inline-block;border:1px solid #078cff;border-radius:99px;padding:9px 16px;color:#d9f8ff;background:#06214b;font-weight:700}.hero h1{font-size:clamp(48px,6vw,82px);line-height:.94;margin:24px 0 12px;letter-spacing:-3px}.hero h1 span{display:block;color:var(--cyan)}.lead{font-size:19px;color:#d4e2f7;line-height:1.6}.checks{display:grid;gap:13px;margin:28px 0;color:#eaf4ff;font-size:17px}.checks div:before{content:"✓";display:inline-grid;place-items:center;background:#087bff;color:white;border-radius:50%;width:24px;height:24px;margin-right:10px;font-weight:900}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.visual{position:relative;min-height:410px;display:grid;place-items:center}.orb{position:absolute;width:min(410px,90%);aspect-ratio:1;border:2px solid #00bfff;border-radius:50%;box-shadow:0 0 55px #008cff77,inset 0 0 45px #008cff55}.phone{position:relative;width:190px;height:355px;border:7px solid #a9c9ff;border-radius:34px;background:linear-gradient(160deg,#152b59,#030815 55%,#5128aa);box-shadow:0 20px 50px #000b,0 0 35px #00bfff88;transform:rotate(-7deg);z-index:1}.phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:70px;height:17px;background:#030817;border-radius:20px}.phone:after{content:"";position:absolute;inset:70px 18px 30px;border-radius:24px;background:radial-gradient(circle at 40% 30%,#f8a7ff,#642cff 35%,#081b4d 70%);box-shadow:0 0 20px #9b5cff}.tool{position:absolute;z-index:2;font-size:76px;filter:drop-shadow(0 0 15px #00aaff)}.tool.one{left:4%;bottom:5%;transform:rotate(-25deg)}.tool.two{right:1%;bottom:10%;font-size:64px;transform:rotate(25deg)}.login-card{background:linear-gradient(145deg,#071a38f5,#020817f5);border:1px solid #078cff;border-radius:25px;box-shadow:0 0 35px #007bff66;padding:0;overflow:hidden;max-width:510px;width:100%;margin:auto}.tabs{display:grid;grid-template-columns:1fr 1fr;background:#06132b}.tab{padding:17px 8px;border:0;color:#e7f4ff;background:transparent;font-weight:800;font-size:16px;cursor:pointer}.tab.active{background:linear-gradient(120deg,#079cff,#0755e8);color:white}.formarea{padding:28px}.formarea h2{text-align:center;margin:0 0 7px;font-size:30px}.sub{text-align:center;color:var(--muted);margin:0 0 24px}.field{width:100%;padding:15px 16px;margin:8px 0;border:1px solid #4676b7;border-radius:12px;background:#0a1b38;color:white;font-size:16px;outline:none}.field:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #00bfff22}.wide{width:100%;margin-top:12px;padding:15px}.switch{text-align:center;color:#d5e4fa;margin:18px 0 0}.link{color:var(--cyan);font-weight:800;cursor:pointer;background:none;border:0;font-size:inherit}.secure{text-align:center;margin-top:22px;background:#063b3c;color:#b9fff0;padding:12px;border-radius:10px;font-weight:700}.status{min-height:22px;text-align:center;color:#ffd37a;font-size:14px;margin-top:12px}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:8px 0 42px}.feature{border:1px solid #086fe5;background:#061735cc;border-radius:15px;padding:22px;text-align:center;box-shadow:0 0 20px #006bff22}.feature b{display:block;margin:9px 0 5px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:14px}.section{padding:35px 0 60px}.section h2{text-align:center;font-size:34px;margin:0 0 10px}.section .intro{text-align:center;color:var(--muted);margin:0 0 28px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#071832;border:1px solid #174e8b;border-radius:16px;padding:24px}.card .emoji{font-size:34px}.card h3{margin:12px 0 8px}.card p{color:var(--muted);line-height:1.5}.pill{display:inline-block;color:#9ceeff;background:#062d52;border:1px solid #087bff;padding:6px 10px;border-radius:99px;font-size:12px}
+footer{border-top:1px solid #087bff;background:#010713;padding:24px 0;color:#c5d5ed}.foot{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}.hidden{display:none!important}.dashboard{padding:30px}.dashhead{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.dashgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.dashbox{padding:20px;border:1px solid #175da5;border-radius:14px;background:#081b39}.dashbox strong{display:block;color:var(--cyan);font-size:24px;margin-top:8px}
+@media(max-width:900px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:35px}.visual{min-height:340px}.features{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.wrap{padding:0 15px}.nav{min-height:72px}.brand{font-size:19px}.brand span span{font-size:18px}.brandmark{width:43px;height:43px}.navbtns .btn{padding:10px;font-size:13px}.hero h1{font-size:52px}.hero{gap:15px}.visual{min-height:300px}.phone{width:145px;height:275px}.tool{font-size:55px}.features,.cards,.dashgrid{grid-template-columns:1fr}.formarea{padding:22px 17px}.formarea h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><div class="brandmark">⚙</div><span>Asraful<span>Mobile Tools</span></span></a>
+<nav class="links"><a href="#home">Home</a><a href="#downloads">Downloads</a><a href="#shop">Shop</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="navbtns"><button class="btn ghost" id="navLogin">Login</button><button class="btn" id="navRegister">Register</button></div>
+</div></header>
+<main id="home" class="wrap">
+<section class="hero">
+<div>
+<div class="eyebrow">⚡ Professional Mobile Servicing Tools</div>
+<h1>Asraful <span>Mobile Tools</span></h1>
+<p class="lead">Buy genuine tools • Download software • Get support</p>
+<div class="checks"><div>Mobile Servicing Tools</div><div>Latest Software & Drivers</div><div>Expert Support</div><div>Genuine Products</div></div>
+<div class="hero-actions"><a class="btn" href="#shop">🛒 Shop Now →</a><a class="btn ghost" href="#downloads">↓ Downloads</a></div>
+</div>
+<div class="visual" aria-label="Mobile servicing illustration"><div class="orb"></div><div class="phone"></div><div class="tool one">🪛</div><div class="tool two">🔧</div></div>
+<div class="login-card" id="authCard">
+<div class="tabs"><button class="tab active" id="customerTab">👥 Customer Login</button><button class="tab" id="adminTab">🛡 Admin Login</button></div>
+<div class="formarea" id="authArea">
+<h2 id="formTitle">Welcome Back!</h2><p class="sub" id="formSub">Login to your account</p>
+<form id="authForm">
+<input class="field" id="nameField" type="text" placeholder="Your full name" autocomplete="name" hidden>
+<input class="field" id="emailField" type="email" placeholder="Enter your email address" autocomplete="email" required>
+<input class="field" id="passwordField" type="password" placeholder="Enter your password" autocomplete="current-password" minlength="6" required>
+<button class="btn wide" id="submitBtn" type="submit">Login</button>
+</form>
+<p class="switch" id="registerSwitch">New Customer? <button class="link" id="showRegister">Create an Account</button></p>
+<div class="secure">🛡 Secure Login with Firebase</div><div class="status" id="status" role="status"></div>
+</div>
+</div>
+<div class="login-card hidden" id="dashboard" style="grid-column:1/-1;max-width:none">
+<div class="dashboard"><div class="dashhead"><div><span class="pill" id="rolePill">ACCOUNT</span><h2 id="dashTitle">Welcome</h2><p class="sub" id="dashEmail"></p></div><button class="btn ghost" id="logoutBtn">Logout</button></div><div class="dashgrid"><div class="dashbox">Account status<strong>Signed in</strong></div><div class="dashbox">Platform<strong>Asraful Mobile Tools</strong></div><div class="dashbox">Next step<strong id="dashNext">Browse tools</strong></div></div><p id="dashNote" class="sub" style="margin-top:24px">Your account is ready.</p></div>
+</div>
+</section>
+<section class="features" id="services"><div class="feature"><div>🚀</div><b>Fast Downloads</b><p>Software and drivers in one place</p></div><div class="feature"><div>🛡️</div><b>Secure Accounts</b><p>Firebase Authentication</p></div><div class="feature"><div>🎧</div><b>Support</b><p>Help with tools and software</p></div><div class="feature"><div>🏆</div><b>Trusted Platform</b><p>Tools for mobile technicians</p></div></section>
+<section class="section" id="downloads"><h2>Software Downloads</h2><p class="intro">Download area — products will be added by the site owner.</p><div class="cards"><div class="card"><div class="emoji">💻</div><span class="pill">Software</span><h3>Mobile Service Software</h3><p>Download links will appear here after they are added.</p></div><div class="card"><div class="emoji">📦</div><span class="pill">Drivers</span><h3>USB & Device Drivers</h3><p>Driver resources will be listed here.</p></div><div class="card"><div class="emoji">🔄</div><span class="pill">Updates</span><h3>Latest Updates</h3><p>New versions and update notes will be published here.</p></div></div></section>
+<section class="section" id="shop"><h2>Mobile Tools Shop</h2><p class="intro">Product catalogue coming soon.</p><div class="cards"><div class="card"><div class="emoji">🪛</div><h3>Repair Tools</h3><p>Precision tools and accessories for technicians.</p></div><div class="card"><div class="emoji">🔬</div><h3>Repair Equipment</h3><p>Equipment listings and product details.</p></div><div class="card"><div class="emoji">🔑</div><h3>Genuine Licenses</h3><p>Authorized software license information.</p></div></div></section>
+<section class="section" id="about"><h2>About Asraful Mobile Tools</h2><p class="intro">A platform for mobile servicing tools, software resources and technician support.</p></section>
+</main>
+<footer id="contact"><div class="wrap foot"><div class="brand"><div class="brandmark">⚙</div><span>Asraful<span>Mobile Tools</span></span></div><div>Contact: add your business phone and email</div><div>© 2026 Asraful Mobile Tools</div></div></footer>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-auth.js";
+import { getFirestore, doc, getDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCfFQD6_TLa7tP4nNtWa0hDGcSw9KpzTnw",
+  authDomain: "asraful-mobile-tools.firebaseapp.com",
+  projectId: "asraful-mobile-tools",
+  storageBucket: "asraful-mobile-tools.firebasestorage.app",
+  messagingSenderId: "844069940623",
+  appId: "1:844069940623:web:795c1974a2a3dd06f36ffa"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const $ = id => document.getElementById(id);
+let role = "customer", mode = "login";
+const status = msg => $("status").textContent = msg;
+function selectRole(next){
+  role = next; mode = "login";
+  $("customerTab").classList.toggle("active", role === "customer");
+  $("adminTab").classList.toggle("active", role === "admin");
+  $("registerSwitch").classList.toggle("hidden", role === "admin");
+  $("nameField").hidden = true;
+  $("formTitle").textContent = role === "admin" ? "Admin Login" : "Welcome Back!";
+  $("formSub").textContent = role === "admin" ? "Sign in to the administrator account" : "Login to your account";
+  $("submitBtn").textContent = "Login"; status("");
+}
+function showRegister(){
+  role = "customer"; mode = "register";
+  $("customerTab").classList.add("active"); $("adminTab").classList.remove("active");
+  $("nameField").hidden = false; $("nameField").required = true;
+  $("formTitle").textContent = "Create Account"; $("formSub").textContent = "Register as a customer";
+  $("submitBtn").textContent = "Create Account"; $("registerSwitch").classList.add("hidden"); status("");
+}
+$("customerTab").addEventListener("click",()=>selectRole("customer"));
+$("adminTab").addEventListener("click",()=>selectRole("admin"));
+$("showRegister").addEventListener("click",showRegister);
+$("navLogin").addEventListener("click",()=>{ $("authCard").scrollIntoView({behavior:"smooth"}); selectRole("customer"); });
+$("navRegister").addEventListener("click",()=>{ $("authCard").scrollIntoView({behavior:"smooth"}); showRegister(); });
+$("authForm").addEventListener("submit",async e=>{
+  e.preventDefault(); const email=$("emailField").value.trim(), password=$("passwordField").value;
+  $("submitBtn").disabled=true; status("Please wait…");
+  try{
+    if(mode==="register"){
+      const name=$("nameField").value.trim();
+      const cred=await createUserWithEmailAndPassword(auth,email,password);
+      await updateProfile(cred.user,{displayName:name});
+      await setDoc(doc(db,"users",cred.user.uid),{name,email,role:"customer",createdAt:serverTimestamp()});
+      status("Account created successfully.");
+    }else{
+      const cred=await signInWithEmailAndPassword(auth,email,password);
+      const adminSnap=await getDoc(doc(db,"admins",cred.user.uid));
+      if(role==="admin" && !adminSnap.exists()){
+        await signOut(auth); throw new Error("This account is not authorized as an admin. Ask the project owner to add your UID to the admins collection.");
+      }
+      if(role==="customer" && adminSnap.exists()){
+        await signOut(auth); throw new Error("This is an admin account. Please use the Admin Login tab.");
+      }
+      status("Login successful.");
+    }
+  }catch(err){status(err.message || "Something went wrong.");}
+  finally{$("submitBtn").disabled=false;}
+});
+$("logoutBtn").addEventListener("click",()=>signOut(auth));
+onAuthStateChanged(auth,async user=>{
+  if(!user){$("dashboard").classList.add("hidden");$("authCard").classList.remove("hidden");return;}
+  let admin=false;
+  try{admin=(await getDoc(doc(db,"admins",user.uid))).exists();}catch(e){console.error(e);}
+  $("authCard").classList.add("hidden");$("dashboard").classList.remove("hidden");
+  $("rolePill").textContent=admin?"ADMIN":"CUSTOMER";
+  $("dashTitle").textContent=admin?"Admin Dashboard":"Customer Dashboard";
+  $("dashEmail").textContent=user.email||"";
+  $("dashNext").textContent=admin?"Manage site (setup pending)":"Browse tools";
+  $("dashNote").textContent=admin?"Admin access verified. Product, order and download management modules can be connected next.":"You are signed in. Your customer account is active.";
+});
+</script>
+</body>
+</html>
