@@ -207,7 +207,8 @@ $("cancelEdit").addEventListener("click",resetSoftwareForm);
 onAuthStateChanged(auth,async user=>{
   if(!user){$("dashboard").classList.add("hidden");$("authCard").classList.remove("hidden");return;}
   let admin=false;
-  try{admin=(await getDoc(doc(db,"admins",user.uid))).exists();}catch(e){console.error(e);}
+  try{const adminDoc = await getDoc(doc(db,"admins",user.uid));
+admin = adminDoc.exists() && adminDoc.data().role === "admin";}catch(e){console.error(e);}
   $("authCard").classList.add("hidden");$("dashboard").classList.remove("hidden");
   $("rolePill").textContent=admin?"ADMIN":"CUSTOMER";
   $("dashTitle").textContent=admin?"Admin Dashboard":"Customer Dashboard";
